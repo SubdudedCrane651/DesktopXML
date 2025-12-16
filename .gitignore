@@ -1,0 +1,6 @@
+/%1.spec
+/.dist
+/DesktopXML.spec
+/__pycache__
+/build
+/dist
